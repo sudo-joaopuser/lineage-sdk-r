@@ -35,6 +35,7 @@ public class DeviceKeysConstants {
         CLEAR_ALL_NOTIFICATIONS,
         NOTIFICATIONS,
         QS_PANEL,
+        AMBIENT_DISPLAY,
         POWER_MENU,
         CONTEXTUAL_SEARCH,
         SILENCE_CALL,

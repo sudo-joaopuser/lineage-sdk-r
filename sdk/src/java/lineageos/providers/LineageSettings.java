@@ -375,7 +375,7 @@ public final class LineageSettings {
             new InclusiveIntegerRangeValidator(0, 86400);
 
     private static final Validator sHardwareKeyActionvalidator =
-            new InclusiveIntegerRangeValidator(0, 23);
+            new InclusiveIntegerRangeValidator(0, 24);
 
     private static final Validator sAlwaysTrueValidator = new Validator() {
         @Override
@@ -1106,10 +1106,11 @@ public final class LineageSettings {
          * 17 - Clear All Notifications
          * 18 - Notifications
          * 19 - Toggle Qs Panel
-         * 20 - Power menu
-         * 21 - Contextual search (Circle to Search)
-         * 22 - Silence incoming call
-         * 23 - Open app or app shortcut (see KEY_ACTION_LAUNCH_APP_SUFFIX)
+         * 20 - Ambient display
+         * 21 - Power menu
+         * 22 - Contextual search (Circle to Search)
+         * 23 - Silence incoming call
+         * 24 - Open app or app shortcut (see KEY_ACTION_LAUNCH_APP_SUFFIX)
          */
         public static final String KEY_HOME_LONG_PRESS_ACTION = "key_home_long_press_action";
 
